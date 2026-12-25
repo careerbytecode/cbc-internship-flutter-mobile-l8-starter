@@ -1,0 +1,6 @@
+.git
+.env
+.dart_tool/
+__pycache__/
+*.pyc
+out/
